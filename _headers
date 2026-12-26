@@ -1,5 +1,5 @@
 /fichas/*.pdf
-  Cache-Control: public, max-age=300, must-revalidate
+  Cache-Control: no-cache, no-store, must-revalidate
   Content-Disposition: inline
   X-Robots-Tag: index, follow
 
