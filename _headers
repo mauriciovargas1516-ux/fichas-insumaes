@@ -1,0 +1,7 @@
+/fichas/*.pdf
+  Cache-Control: public, max-age=86400
+  Content-Disposition: inline
+  X-Robots-Tag: index, follow
+
+/catalogo_fichas.json
+  Cache-Control: no-cache, no-store, must-revalidate

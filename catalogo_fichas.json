@@ -1,0 +1,56 @@
+{
+  "actualizado": "2026-12-26 12:08:37",
+  "total": 5,
+  "fichas": [
+    {
+      "pid": 6540,
+      "sku": "1051-0320",
+      "name": "COMPAS INTERIOR 25-300MM DASQUA",
+      "archivo": "1051-0320.pdf",
+      "kb": 354.7,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial DASQUA (Pág. 168)",
+      "permalink": "https://www.insumaes.cl/producto/compas-interior-25-300mm-dasqua/"
+    },
+    {
+      "pid": 20655,
+      "sku": "14730",
+      "name": "MACHO MAQ HELIC 6X1MM HSS Co 5% ALUMINIO MANGO REFOR IZAR",
+      "archivo": "14730.pdf",
+      "kb": 282.8,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 232)",
+      "permalink": "https://www.insumaes.cl/producto/macho-maq-helic-6x1mm-hss-co-5-aluminio-mango-refor-izar/"
+    },
+    {
+      "pid": 20696,
+      "sku": "56746",
+      "name": "FRESA ANULAR 14X50MM TCT IZAR",
+      "archivo": "56746.pdf",
+      "kb": 298.1,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 161)",
+      "permalink": "https://www.insumaes.cl/producto/fresa-anular-14x50mm-tct-izar/"
+    },
+    {
+      "pid": 8133,
+      "sku": "K11-80",
+      "name": "PLATO TORNO 3G 3\" 80mm UNIV (HUSILLO 16mm) SAN OU",
+      "archivo": "K11-80.pdf",
+      "kb": 163.9,
+      "tipo": "FICHA_INSUMAES",
+      "origen": "Ficha Técnica Oficial INSUMAES",
+      "permalink": "https://www.insumaes.cl/producto/plato-torno-3g-3-univ-husillo-16mm/"
+    },
+    {
+      "pid": 2992,
+      "sku": "MTJNL2020K22",
+      "name": "MTJNL2020K22",
+      "archivo": "MTJNL2020K22.pdf",
+      "kb": 102.9,
+      "tipo": "FICHA_INSUMAES",
+      "origen": "Ficha Técnica Oficial INSUMAES",
+      "permalink": "https://www.insumaes.cl/producto/mtjnl2020k22/"
+    }
+  ]
+}
