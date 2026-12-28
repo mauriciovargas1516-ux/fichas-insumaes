@@ -1,76 +1,76 @@
 {
-  "actualizado": "2026-12-28 10:40:26",
+  "actualizado": "2026-12-28 10:45:23",
   "total": 7,
   "fichas": [
     {
-      "pid": 21085,
-      "sku": "75905",
-      "name": "EXTRACTOR PERNOS Y TORNILLOS M3-M18 IZAR",
-      "archivo": "75905.pdf",
-      "kb": 249.1,
-      "tipo": "HIBRIDA_OFICIAL",
-      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 335)",
-      "permalink": "https://www.insumaes.cl/producto/extractor-pernos-y-tornillos-m3-m18-izar/"
-    },
-    {
-      "pid": 20611,
-      "sku": "28069",
-      "name": "MACHO MAQ HELIC 5X0,8MM INOX HIGH PERFORM MANGO REF IZAR PMX",
-      "archivo": "28069.pdf",
-      "kb": 299.5,
-      "tipo": "HIBRIDA_OFICIAL",
-      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 223)",
-      "permalink": "https://www.insumaes.cl/producto/macho-maq-helic-5x08mm-inox-high-perform-mango-ref-izar-pmx/"
-    },
-    {
-      "pid": 20610,
-      "sku": "28068",
-      "name": "MACHO MAQ HELIC 4X0,7MM INOX HIGH PERFORM MANGO REFOR IZAR PMX",
-      "archivo": "28068.pdf",
-      "kb": 299.5,
-      "tipo": "HIBRIDA_OFICIAL",
-      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 223)",
-      "permalink": "https://www.insumaes.cl/producto/macho-maq-helic-4x07mm-inox-high-perform-mango-refor-izar-pmx/"
-    },
-    {
-      "pid": 10465,
-      "sku": "69832",
-      "name": "GIRA MACHO IZAR M5-M20",
-      "archivo": "69832.pdf",
-      "kb": 235.8,
-      "tipo": "HIBRIDA_OFICIAL",
-      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 328)",
-      "permalink": "https://www.insumaes.cl/producto/gira-macho-izar-m5-m20/"
-    },
-    {
-      "pid": 10466,
-      "sku": "69835",
-      "name": "GIRA MACHO IZAR M13-M32",
-      "archivo": "69835.pdf",
-      "kb": 235.8,
-      "tipo": "HIBRIDA_OFICIAL",
-      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 328)",
-      "permalink": "https://www.insumaes.cl/producto/gira-macho-izar-m13-m32/"
-    },
-    {
-      "pid": 10464,
-      "sku": "69829",
-      "name": "GIRA MACHO IZAR M1-M12",
-      "archivo": "69829.pdf",
-      "kb": 235.8,
-      "tipo": "HIBRIDA_OFICIAL",
-      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 328)",
-      "permalink": "https://www.insumaes.cl/producto/gira-macho-izar-m1-m12/"
-    },
-    {
-      "pid": 6442,
-      "sku": "5511-1105",
-      "name": "ALEXOMETRO 6-10MM 0,01MMX40MM DASQUA",
-      "archivo": "5511-1105.pdf",
-      "kb": 159.9,
+      "pid": 6461,
+      "sku": "5511-2135",
+      "name": "ALEXOMETRO 400-800MM 0,01MMX400MM DASQUA",
+      "archivo": "5511-2135.pdf",
+      "kb": 100.6,
       "tipo": "FICHA_INSUMAES",
       "origen": "Ficha Técnica Oficial INSUMAES",
-      "permalink": "https://www.insumaes.cl/producto/alexometro-6-10mm-001mmx40mm-dasqua/"
+      "permalink": "https://www.insumaes.cl/producto/alexometro-400-800mm-001mmx400mm-dasqua/"
+    },
+    {
+      "pid": 20652,
+      "sku": "14565",
+      "name": "MACHO MAQ HELIC 3X0,5MM HSS Co 5% ALUMINIO MANGO REFOR IZAR",
+      "archivo": "14565.pdf",
+      "kb": 282.4,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 232)",
+      "permalink": "https://www.insumaes.cl/producto/macho-maq-helic-3x05mm-hss-co-5-aluminio-mango-refor-izar/"
+    },
+    {
+      "pid": 20653,
+      "sku": "14577",
+      "name": "MACHO MAQ HELIC 4X0,7MM HSS Co 5% ALUMINIO MANGO REFOR IZAR",
+      "archivo": "14577.pdf",
+      "kb": 282.4,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 232)",
+      "permalink": "https://www.insumaes.cl/producto/macho-maq-helic-4x07mm-hss-co-5-aluminio-mango-refor-izar/"
+    },
+    {
+      "pid": 20654,
+      "sku": "14724",
+      "name": "MACHO MAQ HELIC 5X0,8MM HSS Co 5% ALUMINIO MANGO REFOR IZAR",
+      "archivo": "14724.pdf",
+      "kb": 282.4,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 232)",
+      "permalink": "https://www.insumaes.cl/producto/macho-maq-helic-5x08mm-hss-co-5-aluminio-mango-refor-izar/"
+    },
+    {
+      "pid": 20968,
+      "sku": "74896",
+      "name": "Broca Centro HSSE 5%CO Larga 2x6x80mm IZAR",
+      "archivo": "74896.pdf",
+      "kb": 249.9,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 146)",
+      "permalink": "https://www.insumaes.cl/producto/broca-centro-hsse-5co-larga-2x6x80mm-izar/"
+    },
+    {
+      "pid": 14027,
+      "sku": "74900",
+      "name": "Broca Centro HSSE 5%CO Larga 4x10x100mm IZAR",
+      "archivo": "74900.pdf",
+      "kb": 249.7,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 146)",
+      "permalink": "https://www.insumaes.cl/producto/broca-centro-hsse-5co-larga-4x10mm-izar/"
+    },
+    {
+      "pid": 14029,
+      "sku": "74910",
+      "name": "Broca Centro HSSE 5%CO Larga 5x14x120mm IZAR",
+      "archivo": "74910.pdf",
+      "kb": 249.7,
+      "tipo": "HIBRIDA_OFICIAL",
+      "origen": "Ficha INSUMAES + Catálogo Oficial IZAR (Pág. 146)",
+      "permalink": "https://www.insumaes.cl/producto/broca-centro-hsse-5co-larga-5x14mm-izar/"
     }
   ]
 }
